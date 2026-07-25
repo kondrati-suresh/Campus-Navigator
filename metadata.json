@@ -1,0 +1,6 @@
+{
+  "name": "Campus Navigator",
+  "description": "Interactive floor plans, real-time room occupancy board, QR check-ins, study spot finder, and Gemini AI assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
